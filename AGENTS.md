@@ -177,6 +177,8 @@ La configuración inicial de Pages requiere que el repositorio tenga seleccionad
 
 Carga la skill instalada que corresponda a la tarea. No invoques todas las skills para cada cambio ni copies sus manuales completos dentro de este archivo.
 
+Excepción para el comando `/glosario`: cuando se ejecute `/glosario` (definido en `.opencode/commands/glosario.md`), carga las cinco skills de la tabla siguientes antes de redactar y sigue tanto sus instrucciones como este `AGENTS.md`. Esta excepción prevalece sobre la regla general de no invocar todas las skills.
+
 | Skill                             | Cuándo utilizarla                                                                                                                              |
 | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | `technical-writing`               | Diseñar o redactar documentación técnica, decidir su estructura y mejorar la utilidad para el lector.                                          |

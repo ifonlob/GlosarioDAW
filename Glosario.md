@@ -33,6 +33,7 @@ relativos, así que funcionan en Obsidian y en cualquier otro editor.
 - [Refactorización](Terminos/refactorizacion.md) — mejorar la estructura interna sin cambiar lo que hace.
 - [Signals en Angular](Terminos/signals-angular.md) — estado que avisa a la pantalla cuando cambia.
 - [Sniffing](Terminos/sniffing.md) — leer el tráfico de red o generar la documentación de una API.
+- [Spring Security](Terminos/spring-security.md) — quién entra en la app, qué puede hacer cada uno y defensa frente a ataques habituales.
 - [SSR vs CSR](Terminos/ssr-vs-csr.md) — renderizar la página en el servidor o en el navegador del cliente.
 - [TDD (Spring Boot)](Terminos/tdd-spring-boot.md) — escribir primero la prueba, luego el código mínimo que la pase, y refactorizar.
 - [Tomcat Servlet](Terminos/tomcat-servlet.md) — contenedor servlet de Java: escucha en un puerto y ejecuta servlets para responder peticiones HTTP.

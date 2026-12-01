@@ -162,10 +162,6 @@ flowchart TD
 - [Códigos de estado HTTP](codigos-estado.md) — qué significa 400, 404, 405, 415 y 500.
 - [DTO (Data Transfer Object)](dtos.md) — clase simple para el cuerpo del error.
 - [Bean (Spring Boot)](beans-spring.md) — `GlobalExceptionHandler` también es un bean.
-- [Tests de errores y respuestas coherentes](../Resumenes/tdd-manejo-errores.md) — el
-  material de clase con este mismo manejador y sus tests.
-- [Controladores REST](../Resumenes/controladores-rest.md) — de dónde salen las
-  excepciones que se capturan.
 - [Glosario](../Glosario.md) — índice general.
 
 ## 11. Fuentes y límites de la explicación

@@ -183,10 +183,6 @@ stateDiagram-v2
   las anotaciones que Spring coloca por encima del servlet.
 - [SSR vs CSR](Terminos/ssr-vs-csr.md) — dónde se genera el HTML que acaba
   respondiendo el servidor.
-- [Mecanismos de ejecución del servidor](../Resumenes/mecanismos-ejecucion-servidor.md) —
-  proceso persistente y hilos frente a CGI.
-- [Infraestructura web](../Resumenes/infraestructura-web.md) — servidor web,
-  proxy inverso y contenedores como Tomcat.
 - [Documentación oficial de Apache Tomcat](https://tomcat.apache.org/tomcat-10.1-doc/) —
   manual de la versión 10.1.
 

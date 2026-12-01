@@ -209,14 +209,6 @@ flowchart TD
 - [DTO (Data Transfer Object)](dtos.md) — objeto recomendado para devolver datos.
 - [Códigos de estado HTTP](codigos-estado.md) — qué significa cada código que
   devuelve el controlador.
-- [Controladores REST](../Resumenes/controladores-rest.md) — el resumen de clase
-  con el mismo grupo de anotaciones.
-- [Introducción a Spring Boot](../Resumenes/introduccion-spring-boot.md) — el
-  proyecto Tasks completo.
-- [Capa de servicio](../Resumenes/capa-servicios.md) — dónde va la lógica que
-  llama el controlador.
-- [Tests de errores y respuestas coherentes](../Resumenes/tdd-manejo-errores.md) —
-  pruebas de `@RestControllerAdvice`.
 - [Glosario](../Glosario.md) — índice general.
 
 ## 11. Fuentes y límites de la explicación

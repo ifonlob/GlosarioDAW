@@ -15,7 +15,6 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 DOCS = ROOT / "docs"
 TERM_DIR_ORIG = ROOT / "Terminos"
-RESUMENES_ORIG = ROOT / "Resumenes"
 RECURSOS_ORIG = ROOT / "Recursos"
 PLANTILLAS_ORIG = ROOT / "Plantillas"
 GLOSARIO_ORIG = ROOT / "Glosario.md"
@@ -36,14 +35,6 @@ def copy_terms():
     dest.mkdir(exist_ok=True)
     for md in sorted(TERM_DIR_ORIG.glob("*.md")):
         shutil.copy2(md, dest / md.name)
-
-def copy_resumenes():
-    """Copia resúmenes de temas a docs/resumenes/"""
-    if RESUMENES_ORIG.exists():
-        dest = DOCS / "resumenes"
-        dest.mkdir(exist_ok=True)
-        for md in sorted(RESUMENES_ORIG.glob("*.md")):
-            shutil.copy2(md, dest / md.name)
 
 def copy_resources():
     """Copia recursos a docs/recursos/"""
@@ -76,7 +67,7 @@ def fix_links_in_file(filepath):
     text = re.sub(r'\]\(Glosario\.md([^)#]*)', r'](glosario.md\1', text)
 
     # Enlaces a Terminos/, con la ruta relativa correcta según la profundidad
-    # del archivo dentro de docs/ (p. ej. desde docs/resumenes/ es ../terminos/)
+    # del archivo dentro de docs/
     prefix = "../" * (len(filepath.relative_to(DOCS).parts) - 1)
     text = re.sub(r'\]\(\.\./Terminos/([^)#]+)', rf']({prefix}terminos/\1', text)
     text = re.sub(r'\]\(Terminos/([^)#]+)', rf']({prefix}terminos/\1', text)
@@ -84,10 +75,6 @@ def fix_links_in_file(filepath):
     # Imágenes y enlaces a Recursos
     text = re.sub(r'\]\(Recursos/([^)#]+)', r'](recursos/\1', text)
     text = re.sub(r'\]\(\.\./Recursos/([^)#]+)', r'](../recursos/\1', text)
-
-    # Resúmenes de temas (siempre viven en docs/resumenes/)
-    text = re.sub(r'\]\(\.\./Resumenes/([^)#]+)', rf']({prefix}resumenes/\1', text)
-    text = re.sub(r'\]\(Resumenes/([^)#]+)', rf']({prefix}resumenes/\1', text)
 
     # Entrada
     text = re.sub(r'\]\(\.\./Entrada/([^)#]+)', rf']({prefix}entrada/\1', text)
@@ -103,7 +90,6 @@ def fix_all_links():
 def main():
     clean_docs()
     copy_terms()
-    copy_resumenes()
     copy_resources()
     copy_misc()
     # Generará índices después - pero también copiar Glosario base si queremos? Lo generamos nosotros

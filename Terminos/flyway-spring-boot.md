@@ -173,8 +173,6 @@ flowchart TD
   un bean más y lo ejecuta al arrancar.
 - [Anotaciones de Spring Boot para una API REST](anotaciones-api-rest-spring.md)
   — el resto de piezas de la API que se apoya en esas tablas.
-- [Introducción a Spring Boot](../Resumenes/introduccion-spring-boot.md) —
-  resumen de clase donde Flyway aparece en el perfil de producción.
 - [Glosario](../Glosario.md) — índice general.
 
 *(Pendiente de crear ficha propia para: migración de base de datos, Liquibase,

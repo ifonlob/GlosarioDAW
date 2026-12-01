@@ -156,10 +156,6 @@ sequenceDiagram
 
 - [Bean (Spring Boot)](beans-spring.md) — los controladores y servicios que se
   prueban son beans gestionados por Spring.
-- [Controladores REST](../Resumenes/controladores-rest.md) — `@RestController`
-  y endpoints que se prueban con MockMvc.
-- [Capa de servicio](../Resumenes/capa-servicios.md) — la lógica de negocio que
-  se testa en TDD.
 - [GlobalExceptionHandler en Spring Boot](globalexceptionhandler.md) — se testa
   que los errores se traduzcan a JSON y códigos HTTP correctos.
 - [Glosario](../Glosario.md) — índice general.

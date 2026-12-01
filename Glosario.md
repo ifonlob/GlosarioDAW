@@ -32,6 +32,7 @@ relativos, así que funcionan en Obsidian y en cualquier otro editor.
 - [Refactorización](Terminos/refactorizacion.md) — mejorar la estructura interna sin cambiar lo que hace.
 - [Signals en Angular](Terminos/signals-angular.md) — estado que avisa a la pantalla cuando cambia.
 - [Sniffing](Terminos/sniffing.md) — leer el tráfico de red o generar la documentación de una API.
+- [SSR vs CSR](Terminos/ssr-vs-csr.md) — renderizar la página en el servidor o en el navegador del cliente.
 - [TDD (Spring Boot)](Terminos/tdd-spring-boot.md) — escribir primero la prueba, luego el código mínimo que la pase, y refactorizar.
 
 ## Resúmenes de clase

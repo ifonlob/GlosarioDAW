@@ -34,7 +34,7 @@ relativos, así que funcionan en Obsidian y en cualquier otro editor.
 - [Sniffing](Terminos/sniffing.md) — leer el tráfico de red o generar la documentación de una API.
 - [SSR vs CSR](Terminos/ssr-vs-csr.md) — renderizar la página en el servidor o en el navegador del cliente.
 - [TDD (Spring Boot)](Terminos/tdd-spring-boot.md) — escribir primero la prueba, luego el código mínimo que la pase, y refactorizar.
-- [Tomcat Servlet](Terminos/tomcat-servlet.md) — servidor que ejecuta programas Java llamados servlets para responder peticiones HTTP.
+- [Tomcat Servlet](Terminos/tomcat-servlet.md) — contenedor servlet de Java: escucha en un puerto y ejecuta servlets para responder peticiones HTTP.
 
 ## Resúmenes de clase
 
